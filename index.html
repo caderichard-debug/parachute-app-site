@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Parachute Security | Scam Prevention for Families</title>
+    <meta
+      name="description"
+      content="Parachute Security helps seniors pay safely while trusted family admins review risky transactions in real time."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav">
+        <a class="brand" href="#top" aria-label="Parachute Security home">
+          <span class="brand-mark" aria-hidden="true">P</span>
+          <span class="brand-text">Parachute Security</span>
+        </a>
+        <a class="button button-small button-ghost" href="#waitlist">Join Waitlist</a>
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="container hero-grid">
+          <div>
+            <p class="eyebrow">Elder Scam Protection</p>
+            <h1>Confident payments for seniors. Real-time visibility for families.</h1>
+            <p class="hero-copy">
+              Parachute Security helps seniors stay independent while giving trusted
+              family admins a fast approve-or-deny flow for unusual payments.
+            </p>
+            <div class="hero-actions">
+              <a class="button" href="#waitlist">Get Early Access</a>
+              <a class="button button-ghost" href="#how-it-works">How it works</a>
+            </div>
+          </div>
+          <aside class="hero-card" aria-label="Product highlights">
+            <h2>Built for high-risk moments</h2>
+            <ul>
+              <li>Auto-approve trusted, low-risk payments</li>
+              <li>Escalate unusual requests to linked admins</li>
+              <li>Decisions in seconds with mobile alerts</li>
+              <li>Protection signals for supervised devices</li>
+            </ul>
+          </aside>
+        </div>
+      </section>
+
+      <section class="section trust">
+        <div class="container">
+          <h2>Stop scams without taking away control</h2>
+          <p>
+            Seniors initiate payments as usual. Parachute only interrupts when something
+            looks risky, like unknown recipients or unusual amounts.
+          </p>
+        </div>
+      </section>
+
+      <section class="section" id="how-it-works">
+        <div class="container">
+          <h2>How Parachute works</h2>
+          <div class="steps">
+            <article class="step">
+              <span class="step-number">1</span>
+              <h3>Senior starts a payment</h3>
+              <p>Normal flow, no extra friction for trusted and low-risk activity.</p>
+            </article>
+            <article class="step">
+              <span class="step-number">2</span>
+              <h3>Risk is evaluated instantly</h3>
+              <p>
+                Thresholds and trusted-recipient rules auto-approve safe transactions.
+              </p>
+            </article>
+            <article class="step">
+              <span class="step-number">3</span>
+              <h3>Admin decides risky requests</h3>
+              <p>Linked family admins receive alerts and can approve or deny in real time.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section waitlist" id="waitlist">
+        <div class="container waitlist-grid">
+          <div>
+            <p class="eyebrow">Early Access</p>
+            <h2>Get product updates and launch invites</h2>
+            <p>
+              Join the list for pilot access, feature updates, and rollout timing for
+              families and care organizations.
+            </p>
+          </div>
+          <form
+            id="waitlist-form"
+            class="waitlist-form"
+            action="https://formspree.io/f/YOUR_FORM_ID"
+            method="POST"
+          >
+            <label for="email">Email address</label>
+            <input
+              id="email"
+              name="email"
+              type="email"
+              autocomplete="email"
+              placeholder="you@example.com"
+              required
+            />
+            <input type="hidden" name="source" value="github-pages-landing" />
+            <button class="button" type="submit">Join Waitlist</button>
+            <p id="form-message" class="form-message" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-row">
+        <p>© <span id="year"></span> Parachute Security</p>
+        <a href="mailto:hello@parachutesecurity.app">hello@parachutesecurity.app</a>
+      </div>
+    </footer>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
